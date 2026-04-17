@@ -1,0 +1,114 @@
+/* RESET */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* COLORS */
+:root{
+    --primary: #4E80EE;
+    --secondary:#F8FAFC;
+    --dark:#030616;
+    --border:#D2D5DA;
+}
+
+/* TYPOGRAPHY */
+
+body{
+    font-family: Inter, sans-serif;
+    color: var(--dark);
+    line-height: 2rem;
+}
+
+h1{
+    font-weight: 600; 
+    font-size: 2.25rem; 
+    text-align: center;
+}
+
+h2{
+    font-weight: 600; 
+    font-size: 1.5rem;
+}
+
+p{
+    font-size: 1rem;
+}
+
+a{
+    text-decoration: none;
+    color:var(--primary);
+}
+
+ol, ul{
+    padding-left: 18px;
+}    
+
+ol li {
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+ul li{
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+span{
+    font-weight: bold;
+}
+
+/* LAYOUT */
+:root{
+    --spacing-xs: clamp(0.5rem, 2.5vw, 1rem);
+    --spacing-s: clamp(1rem, 5vw, 2rem);
+    --spacing-m: clamp(1.5rem, 7.5vw, 3rem);
+    --spacing-l: clamp(2rem, 10vw, 4rem);
+    --spacing-xl: clamp(2.5rem, 12.5vw, 5rem);
+
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: var(--spacing-xl) var(--spacing-m);
+
+}
+
+section{
+
+    padding: var(--spacing-m);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+
+    width: fit-content;   
+    
+    border-bottom: 2px solid var(--border);
+
+
+}
+
+div{
+    background-color: var(--secondary);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
